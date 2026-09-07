@@ -1,3 +1,3 @@
 # Latest Autobuilds
 
-[win64-gpl](https://github.com/H7-26/FFmpeg-Builds/releases/download/autobuild-2026-09-06-22-09/ffmpeg-N-126438-gef533ef3a3-win64-gpl.zip)
+[win64-gpl](https://github.com/H7-26/FFmpeg-Builds/releases/download/autobuild-2026-09-07-16-49/ffmpeg-N-126456-ge4ed85ab73-win64-gpl.zip)
